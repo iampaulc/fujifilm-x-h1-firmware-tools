@@ -1,0 +1,35 @@
+{
+  "source": "FWUP0015.DAT",
+  "sha256": "98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0",
+  "kind": 6,
+  "version": "2.21",
+  "payloadOffsetHex": "0x27c",
+  "streams": [
+    {
+      "index": 0,
+      "file": "stream_00_0x230274.bin",
+      "datOffsetHex": "0x230274",
+      "packedSize": 2690819,
+      "unpackedSize": 5879716,
+      "innerHeader": {
+        "wordBits": 32,
+        "baseHex": "0xb51000",
+        "initializedSizeHex": "0x59c000",
+        "entryHex": "0xd40870"
+      }
+    },
+    {
+      "index": 1,
+      "file": "stream_01_0x4d0274.bin",
+      "datOffsetHex": "0x4d0274",
+      "packedSize": 4385410,
+      "unpackedSize": 7954432,
+      "innerHeader": {
+        "wordBits": 32,
+        "baseHex": "0x156d000",
+        "initializedSizeHex": "0x796000",
+        "entryHex": "0x157a020"
+      }
+    }
+  ]
+}
