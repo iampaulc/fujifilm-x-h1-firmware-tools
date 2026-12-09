@@ -8,7 +8,10 @@ Companion repository for **Fujifilm X-H1** (`FWUP0015.DAT`, v2.15) unpacked with
 - **Container Type**: Type 6 (`Payload Offset: 0x27c`, header version `2.21`, release `v2.15`)
 - **SHA-256**: `98187635e5b3e8356fbd9ad91d2d9b45863f2b451d8ce04f3a418d06e99646d0`
 - **Integrity Sums**: 4/4 present Type-6 checksums verified (`image`, `table`, `segment-a`, `segment-b`; `trailer` unused `0xffffffff`)
-- **Support Status**: `FULL` (Method-4 decompress/recompress + Type-6 reseal)
+- **Support Status**: `UNVERIFIED / BRICK RISK` (Method-4 decompress/recompress + Type-6 reseal supported for research; **do NOT flash patched Type-6 images yet**)
+
+> [!WARNING]
+> **Hardware Brick Report ([open-camera-firmware#4](https://github.com/iampaulc/open-camera-firmware/issues/4)):** Flashing a structurally valid, checksum-matching patched `FWUP0015.DAT` (`recompressMethod4` + `invert` + `resealType6Sums`, 4/4 Type-6 sums `MATCH`) succeeded in the on-camera updater and **hard-bricked a real X-H1 on reboot** (dead top LCD, no `DISP/BACK + Power` recovery). A secondary boot-time integrity check on `stream_00` in NAND (or an IPL Method-4 decompressor constraint) is suspected. Do not flash modified firmware until the X-Processor Pro IPL boot check is reverse-engineered.
 
 ## Method-4 Streams
 
